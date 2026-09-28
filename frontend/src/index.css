@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #102033;
+  background: #f5f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #f5f8fc; }
+button, input, select { font: inherit; }
+
+.glass { background: rgba(255,255,255,.82); backdrop-filter: blur(18px); }
+.page-grid {
+  background-image: linear-gradient(rgba(77, 111, 145, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(77, 111, 145, 0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+
+.fade-up { animation: fadeUp .35s ease both; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+.shimmer { position: relative; overflow: hidden; }
+.shimmer::after { content: ''; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent); animation: shimmer 1.5s infinite; }
+@keyframes shimmer { to { transform: translateX(100%); } }
+
+::selection { background: rgba(37, 99, 235, 0.16); color: #0f172a; }
+
+input::placeholder { color: #94a3b8; }
+
+button, a { -webkit-tap-highlight-color: transparent; }
