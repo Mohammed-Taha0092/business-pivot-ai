@@ -6,7 +6,7 @@
 
 A deployable AI/ML mini-project aligned with the AI Lab experiments: data processing, regression, classification, clustering, local-search optimization, reasoning, and AI application development.
 
-## Stack
+## Stack Used
 
 - Frontend: React + Vite + Tailwind CSS + Recharts
 - Backend: Python + FastAPI
@@ -14,7 +14,7 @@ A deployable AI/ML mini-project aligned with the AI Lab experiments: data proces
 - Data: Pandas + NumPy
 - Deployment: Vercel (frontend) + Render (backend)
 
-## Modules
+## Modules Used
 
 1. Data Analysis — Pandas / NumPy / charts
 2. Revenue Prediction — Linear Regression
